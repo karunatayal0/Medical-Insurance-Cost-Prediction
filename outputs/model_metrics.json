@@ -1,0 +1,141 @@
+{
+  "dataset": {
+    "rows": 2500,
+    "features": 10,
+    "train_rows": 2000,
+    "test_rows": 500,
+    "target_mean_usd": 25050.74,
+    "target_median_usd": 22056.15,
+    "target_min_usd": 4323.05,
+    "target_max_usd": 75000.0
+  },
+  "best_model": "Polynomial Ridge (Degree 2)",
+  "best_metrics": {
+    "model": "Polynomial Ridge (Degree 2)",
+    "uses_engineered_features": true,
+    "train_r2": 0.98728,
+    "test_r2": 0.98407,
+    "test_accuracy_pct": 98.41,
+    "test_mae": 1309.49,
+    "test_rmse": 1706.3,
+    "test_mape_pct": 6.14
+  },
+  "cv_5fold": {
+    "mean_r2": 0.98351,
+    "mean_r2_pct": 98.35,
+    "std_r2_pct": 0.14,
+    "fold_r2_pct": [
+      98.41,
+      98.36,
+      98.12,
+      98.32,
+      98.55
+    ]
+  },
+  "all_models": [
+    {
+      "model": "Multiple Linear Regression",
+      "uses_engineered_features": false,
+      "train_r2": 0.93194,
+      "test_r2": 0.92027,
+      "test_accuracy_pct": 92.03,
+      "test_mae": 2700.77,
+      "test_rmse": 3817.52,
+      "test_mape_pct": 11.27
+    },
+    {
+      "model": "Ridge Regression (L2)",
+      "uses_engineered_features": false,
+      "train_r2": 0.93192,
+      "test_r2": 0.92034,
+      "test_accuracy_pct": 92.03,
+      "test_mae": 2700.84,
+      "test_rmse": 3815.99,
+      "test_mape_pct": 11.24
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "uses_engineered_features": true,
+      "train_r2": 0.96715,
+      "test_r2": 0.93135,
+      "test_accuracy_pct": 93.13,
+      "test_mae": 2664.13,
+      "test_rmse": 3542.48,
+      "test_mape_pct": 12.34
+    },
+    {
+      "model": "Random Forest Regressor",
+      "uses_engineered_features": true,
+      "train_r2": 0.98869,
+      "test_r2": 0.96691,
+      "test_accuracy_pct": 96.69,
+      "test_mae": 1858.06,
+      "test_rmse": 2459.33,
+      "test_mape_pct": 8.58
+    },
+    {
+      "model": "Polynomial Ridge (Degree 2)",
+      "uses_engineered_features": true,
+      "train_r2": 0.98728,
+      "test_r2": 0.98407,
+      "test_accuracy_pct": 98.41,
+      "test_mae": 1309.49,
+      "test_rmse": 1706.3,
+      "test_mape_pct": 6.14
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "uses_engineered_features": true,
+      "train_r2": 0.98959,
+      "test_r2": 0.98074,
+      "test_accuracy_pct": 98.07,
+      "test_mae": 1407.86,
+      "test_rmse": 1876.57,
+      "test_mape_pct": 6.46
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "age",
+      "importance_pct": 17.82
+    },
+    {
+      "feature": "bmi",
+      "importance_pct": 17.31
+    },
+    {
+      "feature": "smoker_age",
+      "importance_pct": 16.31
+    },
+    {
+      "feature": "claim_history",
+      "importance_pct": 10.37
+    },
+    {
+      "feature": "children",
+      "importance_pct": 6.7
+    },
+    {
+      "feature": "exercise_frequency_none",
+      "importance_pct": 3.56
+    },
+    {
+      "feature": "diabetic_yes",
+      "importance_pct": 3.12
+    },
+    {
+      "feature": "exercise_frequency_low",
+      "importance_pct": 2.89
+    },
+    {
+      "feature": "bmi_excess_sq",
+      "importance_pct": 2.57
+    },
+    {
+      "feature": "exercise_frequency_moderate",
+      "importance_pct": 2.45
+    }
+  ],
+  "importance_source_model": "Gradient Boosting Regressor",
+  "elapsed_seconds": 10.51
+}
